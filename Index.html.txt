@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sapphire Airlines Pvt Ltd</title>
+<style>
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+    background: url('https://bombardier.com/sites/default/files/styles/retina_2700x860/public/2024-10/DDBA1287_Factsheets2024_7500_S6A0583_V1-web-new-hero-banner-2700x1203.jpg.webp?itok=p8bBgDQv') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  header {
+    background: rgba(0, 38, 77, 0.85);
+    padding: 20px 15px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.7);
+  }
+  header img {
+    width: 240px;
+    max-width: 90vw;
+    margin-bottom: 12px;
+    filter: drop-shadow(0 0 8px #00fff7);
+  }
+  header h1 {
+    margin: 0;
+    font-size: 3.8rem;
+    letter-spacing: 3px;
+    font-weight: 800;
+    text-shadow: 0 0 8px #00d8ff;
+  }
+  header p.slogan {
+    font-size: 2rem;
+    font-style: italic;
+    margin: 10px 0 20px;
+    color: #00f0ffcc;
+  }
+  header p.call {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #a0f7ff;
+  }
+
+  section#about-us {
+    max-width: 900px;
+    margin: 30px auto;
+    background: rgba(0, 38, 77, 0.85);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px #00bfffcc;
+    color: #cceeff;
+    font-size: 1.15rem;
+    line-height: 1.6;
+  }
+  #about-us h2 {
+    font-size: 2.6rem;
+    text-align: center;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px #00d8ff;
+  }
+
+  section#welcome {
+    text-align: center;
+    padding: 30px 20px;
+  }
+  #welcome h2 {
+    font-size: 3rem;
+    text-shadow: 0 0 8px #00eaff;
+  }
+  #welcome p {
+    font-size: 1.3rem;
+    color: #cceeff;
+    max-width: 800px;
+    margin: auto;
+  }
+
+  .contact-booking-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 30px 20px;
+  }
+  .contact-booking-container > section {
+    flex: 1 1 400px;
+    max-width: 600px;
+    background: rgba(0, 38, 77, 0.85);
+    padding: 30px 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 25px #00aaffcc;
+    margin-bottom: 40px;
+  }
+  .contact-booking-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 2rem;
+    color: #00f0ff;
+    text-shadow: 0 0 8px #00caff;
+  }
+  .contact-booking-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  .contact-booking-container label {
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: #c0e8ff;
+  }
+  .contact-booking-container input,
+  .contact-booking-container textarea,
+  .contact-booking-container select {
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    resize: vertical;
+  }
+  .contact-booking-container textarea {
+    min-height: 100px;
+  }
+  .contact-booking-container button {
+    padding: 12px;
+    background: #00caff;
+    border: none;
+    border-radius: 8px;
+    color: #003349;
+    font-weight: 700;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  .contact-booking-container button:hover {
+    background-color: #008fcc;
+    color: #e0f9ff;
+  }
+
+  @media(max-width: 700px) {
+    .contact-booking-container {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="https://sapphireairlines.webmanuals.aero/rest/api/common/site/logo" alt="Sapphire Airlines Logo" />
+  <h1>Sapphire Airlines Pvt Ltd</h1>
+  <p class="slogan">Fly Higher, Fly Sapphire</p>
+  
+
+
+</header>
+
+<section id="welcome">
+  <h2>Welcome to Sapphire Airlines</h2>
+  <p>Experience world-class business aviation tailored for your needs. Travel in comfort, arrive in style.</p>
+</section>
+
+<section id="about-us">
+  <h2>About Us</h2>
+  <p><strong>Sapphire Airlines Private Limited</strong> is a premier non-scheduled air charter operator licensed under NSOP in 2022. We provide luxurious, efficient, and safe air transportation for both domestic and international routes.</p>
+  <p>We currently operate:</p>
+  <ul>
+<li><strong>Agusta AW169 Helicopter (VT-JSD - INR 7,80,000* per hour)</strong><br><img src="https://www.agusta.com/uploads/product/5d0d6c2fd0f225349f0d6da64f686b15.jpg" alt="Agusta AW169" style="max-width:100%; margin-top:10px; border-radius: 8px; box-shadow: 0 0 10px #00e1ffbb;"></li>
+    <li><strong>Challenger 3500 (VT-JST – INR 9,50,000* per hour)</strong><br><img src="https://bombardier.com/sites/default/files/styles/retina_2700x860/public/2024-10/Inflight-Bombardier-Challenger-3500---water-2700-1200.jpg.webp?itok=4IdgLuaX" alt="Challenger 3500" style="max-width:100%; margin-top:10px; border-radius: 8px; box-shadow: 0 0 10px #00e1ffbb;"></li>
+    <li><strong>Global 7500 (VT-JSJ – INR 18,00,000* per hour)</strong><br><img src="https://bombardier.com/sites/default/files/styles/retina_2700x860/public/2024-10/DDBA1287_Factsheets2024_7500_S6A0583_V1-web-new-hero-banner-2700x1203.jpg.webp?itok=p8bBgDQv" alt="Global 7500" style="max-width:100%; margin-top:10px; border-radius: 8px; box-shadow: 0 0 10px #00e1ffbb;"></li>
+  <p style="font-size: 0.95rem; color: #ffdddd;"><em>* Prices exclude taxes. Terms and conditions apply.</em></p>
+  <p>Our journey began with import of a helicopter Agusta AW169 which commenced operations in 2022. The Challenger 3500 joined our fleet in February 2024 and started commercial flights by April 2024. Most recently, the Global 7500 was imported in June 2024 and launched operations in August 2024.</p>
+  <p>Sapphire Airlines continues to expand its footprint in business aviation with a commitment to excellence, safety, and personalized service.</p>
+</section>
+
+<div class="contact-booking-container">
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required placeholder="Your full name" />
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required placeholder="you@example.com" />
+      <label for="phone">Phone</label>
+      <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" />
+      <label for="message">Message</label>
+      <textarea id="message" name="message" placeholder="Write your message here..." rows="5"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  
+</div>
+
+<script>
+  const today = new Date().toISOString().split('T')[0];
+  document.getElementById('departure-date').setAttribute('min', today);
+  document.getElementById('return-date').setAttribute('min', today);
+  document.getElementById('departure-date').addEventListener('change', function(e) {
+    document.getElementById('return-date').setAttribute('min', e.target.value);
+  });
+
+  document.querySelector('#contact form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert('Thank you for contacting Sapphire Airlines! We will get back to you soon.');
+    e.target.reset();
+  });
+
+  document.querySelector('#booking form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const country = e.target.country.value;
+    const dep = e.target['departure-date'].value;
+    const ret = e.target['return-date'].value;
+    const pax = e.target.pax.value;
+    alert(`Booking requested:\nDestination: ${country}\nDeparture: ${dep}\nReturn: ${ret}\nPassengers: ${pax}`);
+    e.target.reset();
+  });
+</script>
+
+<section id="office">
+  <h2>Our Corporate Office</h2>
+  <p>Visit us at AJL House, Mumbai.</p>
+  <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3769.2225059283543!2d72.8457999!3d19.05651!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c92180e49b11%3A0x562b888c4a4fd2cb!2sAJL%20House!5e0!3m2!1sen!2sin!4v1691598381260!5m2!1sen!2sin" 
+    width="100%" height="400" style="border:0; border-radius: 12px; box-shadow: 0 0 20px #00bfffaa;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</section>
+<footer style="text-align: center; padding: 20px; background-color: rgba(0, 38, 77, 0.8); color: #a0f7ff; font-size: 1.2rem;">
+  Send Enquiry on OPS@sapphireair.in or Call us on 022 6913 6133
+<div style="position: fixed; bottom: 10px; right: 20px; font-size: 0.9rem; color: #a0f7ff; background-color: rgba(0, 38, 77, 0.7); padding: 5px 10px; border-radius: 6px; box-shadow: 0 0 10px #00d8ff;">GSTIN: 27AAMCS2862H1Z0</div>
+</body>
+</html>
